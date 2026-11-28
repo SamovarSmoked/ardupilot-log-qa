@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ardupilot-log-qa"
+version = "0.1.0"
+description = "Automated QA checklist analyzer and HTML report generator for ArduPilot DataFlash (.bin / .log) logs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Artem Petryk", email = "artemsergeevich2091@gmail.com"}
+]
+keywords = ["ardupilot", "uav", "ugv", "mavlink", "dataflash", "qa", "embedded", "diagnostics"]
+dependencies = []
+
+[project.scripts]
+ardupilot-qa = "ardupilot_log_qa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
